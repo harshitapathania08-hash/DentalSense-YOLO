@@ -109,7 +109,7 @@ export default function App() {
 
       <section className="intro">
         <p className="eyebrow">
-          AI-BASED DENTAL X-RAY SCREENING
+          AI BASED DENTAL X-RAY SCREENING
         </p>
 
         <h1>Dental Analysis</h1>
