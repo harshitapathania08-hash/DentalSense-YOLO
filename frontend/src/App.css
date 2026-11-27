@@ -5,7 +5,7 @@
 body {
   margin: 0;
   background: #f6f8fd;
-  color: #FFC0CB;
+  color: #00008B;
   font: 15px Arial, sans-serif;
 }
 
@@ -39,7 +39,7 @@ button {
 }
 
 .logo span {
-  color: #FFC0CB;
+  color: #00008B;
 }
 
 .tag,
